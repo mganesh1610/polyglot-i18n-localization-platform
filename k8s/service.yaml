@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: polyglot-i18n-service
+  labels:
+    app: polyglot-i18n-platform
+spec:
+  type: ClusterIP
+  selector:
+    app: polyglot-i18n-platform
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080
+      protocol: TCP

@@ -1,0 +1,28 @@
+# Raw downloaded CLDR datasets & local databases
+data/raw/
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated object storage bundle exports (re-created by run_pipeline.py)
+outputs/object_storage_bundles/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node & frontend build artifacts
+node_modules/
+dist/
+build/
+.next/
+
+# OS & editor files
+.DS_Store
+*.swp
+.env

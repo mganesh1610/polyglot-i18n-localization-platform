@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: polyglot-i18n-config
+  labels:
+    app: polyglot-i18n-platform
+data:
+  POLYGLOT_ENV: "production"
+  POLYGLOT_QA_THRESHOLD: "0.80"
+  POLYGLOT_SUPPORTED_LOCALES: "en,es,fr,de,ja,hi,zh-Hans,pt-BR,ko,ru,ar,he,fa,ur"
+  POLYGLOT_BUNDLE_VERSION: "v1.0.0"

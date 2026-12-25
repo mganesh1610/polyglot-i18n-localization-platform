@@ -1,0 +1,49 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: polyglot-i18n-pipeline
+  labels:
+    app: polyglot-i18n-platform
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: polyglot-i18n-platform
+  template:
+    metadata:
+      labels:
+        app: polyglot-i18n-platform
+    spec:
+      containers:
+        - name: localization-engine
+          image: polyglot-i18n-localization-platform:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
+              name: http
+          envFrom:
+            - configMapRef:
+                name: polyglot-i18n-config
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "256Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+          livenessProbe:
+            exec:
+              command: ["python3", "-c", "import i18n_sdk, pipeline; print('ok')"]
+            initialDelaySeconds: 10
+            periodSeconds: 30
+          readinessProbe:
+            exec:
+              command: ["python3", "-c", "from pathlib import Path; assert Path('sql/schema.sql').exists()"]
+            initialDelaySeconds: 5
+            periodSeconds: 15
+          volumeMounts:
+            - name: bundle-storage
+              mountPath: /app/outputs/object_storage_bundles
+      volumes:
+        - name: bundle-storage
+          emptyDir: {}

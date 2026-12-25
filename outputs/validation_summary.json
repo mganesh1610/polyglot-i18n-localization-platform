@@ -1,0 +1,297 @@
+{
+  "platform": "polyglot-i18n-localization-platform",
+  "cldr_version": "49",
+  "unicode_version": "16.0.0",
+  "datasets": [
+    {
+      "key": "cldr_plurals",
+      "name": "Unicode CLDR Cardinal Plurals",
+      "url": "https://cdn.jsdelivr.net/npm/cldr-core/supplemental/plurals.json",
+      "sha256": "166cc4c4d7f45a3888c781e4e48974aab40f50bd42e592eacdcc79419f280353",
+      "bytes": 76770,
+      "rows": 503
+    },
+    {
+      "key": "cldr_ordinals",
+      "name": "Unicode CLDR Ordinal Plurals",
+      "url": "https://cdn.jsdelivr.net/npm/cldr-core/supplemental/ordinals.json",
+      "sha256": "3d2b2e70009e0d655f459683d1a32a124b13e75438c7ddc084e6597d3b460e6a",
+      "bytes": 19570,
+      "rows": 196
+    },
+    {
+      "key": "cldr_currency_data",
+      "name": "Unicode CLDR Currency Precision & Region Data",
+      "url": "https://cdn.jsdelivr.net/npm/cldr-core/supplemental/currencyData.json",
+      "sha256": "c187138fb1a91508056924caa7e11a63d4d579c2f34176949afa817f7ed63715",
+      "bytes": 71167,
+      "rows": 342
+    },
+    {
+      "key": "cldr_likely_subtags",
+      "name": "Unicode CLDR Likely Subtags",
+      "url": "https://cdn.jsdelivr.net/npm/cldr-core/supplemental/likelySubtags.json",
+      "sha256": "95447c75a7e54f7f9900f696ca96881aa2f6fab26d3c1f897f5f3c2a21e876fb",
+      "bytes": 222356,
+      "rows": 7868
+    },
+    {
+      "key": "cldr_script_metadata",
+      "name": "Unicode CLDR Script Metadata (RTL & Density)",
+      "url": "https://cdn.jsdelivr.net/npm/cldr-core/scriptMetadata.json",
+      "sha256": "d53106123bffd1063e202da195b1bc084371a744cdc4cf1bdca297127ad84acb",
+      "bytes": 63483,
+      "rows": 184
+    },
+    {
+      "key": "cldr_localenames_en",
+      "name": "Unicode CLDR English Language Display Names",
+      "url": "https://cdn.jsdelivr.net/npm/cldr-localenames-full/main/en/languages.json",
+      "sha256": "6180f817207decbc0f9cd0deb34ed0bad3256ff4d03c3c4252706285e8636b88",
+      "bytes": 21049,
+      "rows": 701
+    },
+    {
+      "key": "cldr_localenames_ar",
+      "name": "Unicode CLDR Arabic Language Display Names",
+      "url": "https://cdn.jsdelivr.net/npm/cldr-localenames-full/main/ar/languages.json",
+      "sha256": "8d58b2577ce5334298fa64d12ce76ab41e945e1008067ee96a470bae05714ddf",
+      "bytes": 23175,
+      "rows": 574
+    },
+    {
+      "key": "cldr_localenames_ja",
+      "name": "Unicode CLDR Japanese Language Display Names",
+      "url": "https://cdn.jsdelivr.net/npm/cldr-localenames-full/main/ja/languages.json",
+      "sha256": "c3ad61ac4738e2879e116c16a1a8d20f610941dfc7544e75b84a027a4d068715",
+      "bytes": 25423,
+      "rows": 661
+    },
+    {
+      "key": "cldr_localenames_he",
+      "name": "Unicode CLDR Hebrew Language Display Names",
+      "url": "https://cdn.jsdelivr.net/npm/cldr-localenames-full/main/he/languages.json",
+      "sha256": "56e7e7734e8768041ff907a15bb6612083cf0779ec5d693293f4f34ab2f693ee",
+      "bytes": 20392,
+      "rows": 573
+    }
+  ],
+  "cldr_catalog_counts": {
+    "cardinal_locales": 225,
+    "ordinal_locales": 109,
+    "currency_entries": 76,
+    "likely_subtags": 7868,
+    "scripts": 184,
+    "total_cldr_records": 8827
+  },
+  "cldr_rule_sweep": {
+    "cardinal_locales_tested": 225,
+    "ordinal_locales_tested": 109,
+    "cardinal_evaluations": 2250,
+    "ordinal_evaluations": 1090,
+    "currency_fraction_rules_checked": 76,
+    "total_cldr_evaluations": 3416
+  },
+  "supported_locales_count": 14,
+  "rtl_locales": [
+    "ar",
+    "he",
+    "fa",
+    "ur"
+  ],
+  "ltr_locales": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "ja",
+    "hi",
+    "zh-Hans",
+    "pt-BR",
+    "ko",
+    "ru"
+  ],
+  "cli_extraction": {
+    "scanned_tsx_ts_files": 4,
+    "extracted_ui_keys_count": 26,
+    "hardcoded_findings_count": 0
+  },
+  "qa_pipeline": {
+    "total_evaluated": 104,
+    "status_counts": {
+      "approved": 97,
+      "pending_review": 1,
+      "needs_edit": 6
+    },
+    "flag_counts": {
+      "placeholder_parity": 1,
+      "rtl_unicode_isolate_safety": 1,
+      "length_expansion_bounds": 1,
+      "glossary_consistency": 1,
+      "cldr_plural_coverage": 2
+    },
+    "defect_detection_confusion_matrix": {
+      "tp": 6,
+      "fp": 0,
+      "tn": 98,
+      "fn": 0
+    },
+    "qa_gate_precision": 1.0,
+    "qa_gate_recall": 1.0,
+    "hitl_queue_before_review": 7,
+    "hitl_queue_after_review": 6
+  },
+  "published_bundles": {
+    "version_tag": "v1.0.0",
+    "bundle_count": 20,
+    "variants": [
+      "control",
+      "variant_b"
+    ],
+    "locales_published": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fa",
+      "fr",
+      "he",
+      "hi",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "ur",
+      "zh-Hans"
+    ]
+  },
+  "locale_readiness": [
+    {
+      "locale_code": "ar",
+      "direction": "rtl",
+      "total_candidates": 12,
+      "approved_count": 11,
+      "pending_review_count": 0,
+      "needs_edit_count": 1,
+      "avg_qa_score": 0.9275
+    },
+    {
+      "locale_code": "de",
+      "direction": "ltr",
+      "total_candidates": 7,
+      "approved_count": 6,
+      "pending_review_count": 0,
+      "needs_edit_count": 1,
+      "avg_qa_score": 0.9001
+    },
+    {
+      "locale_code": "en",
+      "direction": "ltr",
+      "total_candidates": 7,
+      "approved_count": 7,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9686
+    },
+    {
+      "locale_code": "es",
+      "direction": "ltr",
+      "total_candidates": 8,
+      "approved_count": 8,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9684
+    },
+    {
+      "locale_code": "fa",
+      "direction": "rtl",
+      "total_candidates": 6,
+      "approved_count": 6,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9707
+    },
+    {
+      "locale_code": "fr",
+      "direction": "ltr",
+      "total_candidates": 10,
+      "approved_count": 8,
+      "pending_review_count": 0,
+      "needs_edit_count": 2,
+      "avg_qa_score": 0.8712
+    },
+    {
+      "locale_code": "he",
+      "direction": "rtl",
+      "total_candidates": 8,
+      "approved_count": 8,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9684
+    },
+    {
+      "locale_code": "hi",
+      "direction": "ltr",
+      "total_candidates": 6,
+      "approved_count": 6,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9707
+    },
+    {
+      "locale_code": "ja",
+      "direction": "ltr",
+      "total_candidates": 6,
+      "approved_count": 6,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9688
+    },
+    {
+      "locale_code": "ko",
+      "direction": "ltr",
+      "total_candidates": 6,
+      "approved_count": 6,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9569
+    },
+    {
+      "locale_code": "pt-BR",
+      "direction": "ltr",
+      "total_candidates": 7,
+      "approved_count": 7,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9701
+    },
+    {
+      "locale_code": "ru",
+      "direction": "ltr",
+      "total_candidates": 10,
+      "approved_count": 8,
+      "pending_review_count": 0,
+      "needs_edit_count": 2,
+      "avg_qa_score": 0.9181
+    },
+    {
+      "locale_code": "ur",
+      "direction": "rtl",
+      "total_candidates": 6,
+      "approved_count": 6,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9707
+    },
+    {
+      "locale_code": "zh-Hans",
+      "direction": "ltr",
+      "total_candidates": 5,
+      "approved_count": 5,
+      "pending_review_count": 0,
+      "needs_edit_count": 0,
+      "avg_qa_score": 0.9714
+    }
+  ],
+  "pipeline_runtime_ms": 46.8
+}
